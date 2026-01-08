@@ -2,6 +2,14 @@
 
 A Node.js backend script that listens to real-time admin crypto transaction events and sends enriched Slack alerts for high-risk withdrawals.
 
+## Overview
+This project is a Node.js-based real-time crypto transaction monitoring system.
+It listens to live blockchain transaction events using WebSockets, processes
+incoming data asynchronously, and sends formatted notifications to Slack.
+
+The project demonstrates event-driven architecture, real-time data handling,
+and secure management of sensitive credentials using environment variables.
+
 ## Features
 - Real-time WebSocket listener for admin transaction events
 - High withdrawal detection
